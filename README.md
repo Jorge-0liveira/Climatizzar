@@ -1,73 +1,94 @@
-# Welcome to your Lovable project
+# Climatizzar
 
-## Project info
+Site institucional em **React + Vite + TailwindCSS** para empresa de climatização, com calculadora de BTUs, depoimentos, integração com WhatsApp e Google Analytics.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Sobre o projeto
 
-## How can I edit this code?
+Site institucional desenvolvido com **React, Vite, TypeScript e TailwindCSS** para a empresa **Climatizzar**, com foco em apresentação profissional, responsividade, performance e conversão.
 
-There are several ways of editing your application.
+O objetivo do projeto é oferecer uma landing page moderna para empresa de climatização, com navegação fluida, visual profissional e recursos úteis para o usuário.
 
-**Use Lovable**
+O site foi construído para transmitir credibilidade, facilitar o contato comercial e entregar uma experiência agradável tanto no desktop quanto no mobile.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Funcionalidades
 
-Changes made via Lovable will be committed automatically to this repo.
+- Hero section moderna e responsiva  
+- Seção de serviços  
+- Seção de diferenciais  
+- Calculadora de BTUs interativa  
+- Depoimentos com armazenamento local no navegador  
+- Integração com WhatsApp  
+- Integração com Google Analytics  
+- Layout responsivo para desktop e mobile  
+- Estrutura organizada em componentes reutilizáveis  
 
-**Use your preferred IDE**
+## Tecnologias utilizadas
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- React  
+- Vite  
+- TypeScript  
+- TailwindCSS  
+- Lucide React  
+- Embla Carousel  
+- Google Analytics  
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Estrutura do projeto
 
-Follow these steps:
+```bash
+src/
+  assets/
+  components/
+    BtuCalculator.tsx
+    Footer.tsx
+    Header.tsx
+    HeroSection.tsx
+    TestimonialsSection.tsx
+    WhatsAppFloat.tsx
+  hooks/
+  lib/
+    analytics.ts
+  pages/
+  App.tsx
+  main.tsx
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
-npm i
+  Como executar o projeto
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+Clone o repositório:
+git clone https://github.com/seu-usuario/seu-repositorio.git
+
+Acesse a pasta do projeto:
+cd seu-repositorio
+
+Instale as dependências:
+npm install
+
+Execute em ambiente de desenvolvimento:
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+Depois abra no navegador o endereço exibido no terminal, normalmente:
+http://localhost:8080
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Build para produção
 
-**Use GitHub Codespaces**
+Para gerar a versão de produção:
+npm run build
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
 
-## What technologies are used for this project?
 
-This project is built with:
+## Observações
+Os depoimentos adicionados pelo usuário ficam salvos no localStorage do navegador.
+O projeto possui integração com Google Analytics para acompanhamento de visitas e interações.
+O botão de contato direciona para o WhatsApp da empresa.
+Melhorias futuras
+Integração com banco de dados para depoimentos persistentes
+Painel administrativo
+Formulário de contato com envio real
+SEO avançado
+Integração com Google Search Console
+Autor
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Jorge
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Projeto desenvolvido para fins institucionais e comerciais da Climatizzar.

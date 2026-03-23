@@ -10,7 +10,7 @@ export default function HeroSection() {
       className="relative min-h-screen flex items-center overflow-hidden pt-20"
     >
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent to-background" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#4990ce] via-[#dae9f8] to-[#ffffff]" />
       <div className="absolute top-20 right-10 opacity-10">
         <Snowflake className="h-64 w-64 text-primary animate-float" />
       </div>

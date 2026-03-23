@@ -52,7 +52,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2 text-background/60">
                 <Mail className="h-4 w-4 text-primary" />
-                contato@climatizzar.com.br
+                Climatizzar0@gmail.com
               </li>
               <li className="flex items-start gap-2 text-background/60">
                 <MapPin className="h-4 w-4 text-primary mt-0.5" />
@@ -60,19 +60,21 @@ export default function Footer() {
               </li>
             </ul>
             <div className="flex gap-3 mt-5">
-              <a href="#" className="h-9 w-9 rounded-full bg-background/10 flex items-center justify-center hover:bg-primary/20 transition-colors" aria-label="Instagram">
+              <a href="https://www.instagram.com/climatizzar01/" className="h-9 w-9 rounded-full bg-background/10 flex items-center justify-center hover:bg-primary/20 transition-colors" aria-label="Instagram">
                 <Instagram className="h-4 w-4" />
-              </a>
-              <a href="#" className="h-9 w-9 rounded-full bg-background/10 flex items-center justify-center hover:bg-primary/20 transition-colors" aria-label="Facebook">
-                <Facebook className="h-4 w-4" />
               </a>
             </div>
           </div>
         </div>
 
+        <ul className="text-center text-xs text-background/40">
+            CNPJ: 64.339.679/0001-20 | Florianópolis – SC
+        </ul>
+        
         <div className="border-t border-background/10 pt-6 text-center text-xs text-background/40">
           © {new Date().getFullYear()} Climatizzar. Todos os direitos reservados.
         </div>
+        
       </div>
     </footer>
   );

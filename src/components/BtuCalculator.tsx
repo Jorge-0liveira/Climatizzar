@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Slider } from "@/components/ui/slider";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import { trackEvent } from "@/lib/analytics";
 
 const WHATSAPP_URL = "https://wa.me/5548999734055?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20ar-condicionado!";
 
@@ -188,7 +189,18 @@ export default function BtuCalculator() {
                   </div>
 
                   <Button
-                    onClick={() => setShowResult(true)}
+                    onClick={() => {
+                      setShowResult(true);
+
+                      trackEvent("btu_calculated", {
+                        area,
+                        people,
+                        sun,
+                        ambient,
+                        ceiling,
+                        recommended_btu: recommended,
+                      });
+                    }}
                     className="w-full gap-2 text-base shadow-lg shadow-primary/25"
                     size="lg"
                   >
@@ -252,7 +264,16 @@ export default function BtuCalculator() {
                       </div>
 
                       <Button asChild className="w-full gap-2 shadow-lg shadow-primary/25" size="lg">
-                        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+                          <a
+                            href={WHATSAPP_URL}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={() =>
+                              trackEvent("click_whatsapp", {
+                                location: "calculator_result",
+                              })
+                            }
+                          >
                           <MessageCircle className="h-5 w-5" />
                           Solicitar Orçamento
                         </a>
